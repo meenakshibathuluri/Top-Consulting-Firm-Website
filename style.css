@@ -29,7 +29,7 @@
 }
 .Hero-section {
   height: 700px;
-  width: 84.5vw;
+  width: 100vw;
   background-image: url("images/Heroimage.jpg");
   background-position: center;
   background-size: cover;
@@ -216,7 +216,7 @@
 .Our-team-card {
   background-color: #f7bc08;
   width: 500px;
-  height: 1150px;
+  height: 1100px;
   margin-left: 200px;
   border-radius: 20px;
   margin-top: 5px;
@@ -321,6 +321,7 @@
   width: 500px;
   font-size: 20px;
   padding-left: 200px;
+  padding-top: 100px;
 }
 .Consultancy-button {
   background-color: #f7bc08;
@@ -368,6 +369,7 @@
   height: 200px;
   margin-left: 350px;
   margin-top: 30px;
+  padding-top: 50px;
 }
 
 .Advise-card-container {
@@ -557,9 +559,6 @@
     font-size: 16px;
     outline: none;
 }
-.contact-form textarea {
-    resize: none;
-}
 .contact-form button {
     background: #f7c600;
     border: none;
@@ -570,11 +569,4 @@
 .contact-form button:hover {
     background: #e6b800;
 }
-.credit {
-    margin-top: 25px;
-    font-size: 14px;
-}
-.credit a {
-    color: #000;
-    text-decoration: underline;
-}
+
